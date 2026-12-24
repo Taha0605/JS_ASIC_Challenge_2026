@@ -18,14 +18,16 @@ project:
   # Don't forget to also update `PROJECT_SOURCES` in test/Makefile.
   source_files:
     - "tt_um_taha0605_protoemu.v"
+    - "uart_tx.v"
+    - "hello_seq.v"
 
 # The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
   # Inputs
-  ui[0]: ""
-  ui[1]: ""
-  ui[2]: ""
+  ui[0]: "BAUD_SEL0"
+  ui[1]: "BAUD_SEL1"
+  ui[2]: "TX_EN"
   ui[3]: "UART RX"
   ui[4]: ""
   ui[5]: ""

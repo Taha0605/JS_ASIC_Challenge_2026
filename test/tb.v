@@ -23,6 +23,9 @@ module tb ();
   wire [7:0] uio_out;
   wire [7:0] uio_oe;
 
+  // UART TX pin broken out as a 1-bit net so cocotb can wait on its edges.
+  wire tx_pin = uo_out[4];
+
   // Replace tt_um_example with your module name:
   tt_um_taha0605_protoemu user_project (
       .ui_in  (ui_in),    // Dedicated inputs
